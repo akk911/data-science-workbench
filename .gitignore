@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Data - NEVER commit raw/client data
+*.csv
+*.xlsx
+*.xls
+*.parquet
+*.db
+*.sqlite
+*.feather
+data/
+datasets/
+
+# Notebooks checkpoints
+.ipynb_checkpoints/
+
+# Model artifacts
+*.joblib
+*.pkl
+*.model
+models/
+
+# Reports output
+reports/*.pdf
+reports/*_out.*
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
